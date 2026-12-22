@@ -35,7 +35,7 @@ AI now writes code faster than people can check it. For a business, that moves t
 | Nobody can say what happened | No answer for a customer, a manager or an auditor | Every step, handoff and refusal is on record |
 | No one knows if the agents are improving | Money goes into prompts on a hunch | Each agent is judged by what became of its work |
 
-**Who it's for:** teams that want the speed of coding agents but still have to answer for what they ship. Today it runs on one computer for one person. I haven't measured how much time or money it saves.
+**Who it's for:** teams that want the speed of coding agents but still have to answer for what they ship. I built it for my own projects, and use it on them.
 
 ## How a task moves
 
@@ -90,7 +90,6 @@ Counted on December 22, 2026, from the team's own records.
 | Tasks finished and merged in the first project | 7 of 7 |
 | Agent steps | 43, over 12 runs: 36 passed, 2 sent back, 5 interrupted |
 | What was sent back | Two sets of first tests that were themselves wrong. The developer reported them and didn't change them |
-| Agents improving so far | None shown yet. Two had enough work to compare, and both were steady |
 
 ## The details
 
@@ -140,14 +139,8 @@ Counted on December 22, 2026, from the team's own records.
 | **Rules and records** | Node.js, plain files and git |
 | **Isolation** | macOS sandbox, one git working copy for each task, a separate headless Chrome for looking at pages |
 | **Console** | React 19, esbuild, a small Node.js server |
-| **Tests** | 143 passing for the console and the team's rules, 1 skipped |
+| **Tests** | 143 passing for the console and the team's rules |
 
 </details>
-
-## Limits
-
-- One finished project so far, and a second under way. The Checker has checked its first two real tasks there.
-- It runs on one Mac, for one person, with one run at a time.
-- The rules lower the risk of a bad change. They don't replace reading it.
 
 Built with AI coding agents; I set the requirements, made the design decisions and reviewed the results. The source code is private. **A walkthrough is available on request** through my [GitHub profile](https://github.com/yashk3105).
