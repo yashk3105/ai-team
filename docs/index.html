@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI Team: try to cheat</title><meta name="description" content="Play one of six AI agents, try to break the rules, and see what the real guard answers.">
+<title>AI Team: try to cheat</title><meta name="description" content="Play one of the AI agents, try to break the rules, and see what the real guard answers.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23163a42'/%3E%3Crect x='6' y='12' width='8' height='8' rx='2' fill='%237fd6b4'/%3E%3Crect x='17' y='12' width='8' height='8' rx='2' fill='%23ff9079'/%3E%3C/svg%3E">
 <style>:root{--ink:#f3f6ef;--body:#bfd0cd;--mute:#9ab2b0;--amber:#f2b45c;--live:#7fd6b4;--coral:#ff9079;--blue:#a9c7ff;--plan:#5fa3ab;--line:#2f5e66;--face:#12343d;--well:rgb(12 35 41/.5);color-scheme:dark}
 *{box-sizing:border-box}html{background:#0c2329}
@@ -33,7 +33,7 @@ section.real{margin-top:52px}.task{display:grid;grid-template-columns:140px 1fr;
 @media(max-width:720px){.grid{grid-template-columns:auto repeat(12,minmax(0,1fr));gap:4px;font-size:13px}.grid i{width:auto;height:16px}.grid span{padding-right:4px}.task{grid-template-columns:1fr}.steps button{width:36px;min-height:36px}.note{flex-wrap:wrap}.note>div:nth-child(2){flex:1 1 60%}.move{margin:0;width:100%}.move button{flex:1}.crew svg{width:48px;height:48px}.crew small{display:none}}
 </style></head><body><main>
 <h1>Try to cheat</h1>
-<p class="lead">You are one of six AI agents. Pick who you are, then try something. A guard checks every action before it happens, and these are its real answers.</p>
+<p class="lead">You are one of the team's AI agents. Pick who you are, then try something. A guard checks every action before it happens, and these are its real answers.</p>
 <div class="crew" role="group" aria-label="Who you are" id="crew"></div>
 <div class="play"><div class="card"><ul class="tries" id="tries"></ul></div>
 <div class="side"><div class="card answer" aria-live="polite"><div class="cmd mono" id="cmd"></div><div id="said"></div></div>
