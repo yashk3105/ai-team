@@ -1,6 +1,13 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI Team: try to cheat</title><meta name="description" content="Play one of the AI agents, try to break the rules, and see what the real guard answers.">
+<title>AI Team: agents that can't approve their own work</title>
+<meta name="description" content="For teams that must answer for what AI builds. AI agents plan, build, review and test the software, and a person approves it. Play one of the agents and try to cheat.">
+<link rel="canonical" href="https://yashk3105.github.io/ai-team/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="AI Team"><meta property="og:url" content="https://yashk3105.github.io/ai-team/">
+<meta property="og:title" content="AI Team: agents that can't approve their own work">
+<meta property="og:description" content="For teams that must answer for what AI builds. AI agents plan, build, review and test the software, and a person approves it. Play one of the agents and try to cheat.">
+<meta property="og:image" content="https://yashk3105.github.io/ai-team/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="AI Team. AI agents build the software. None of them can approve its own work.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23163a42'/%3E%3Crect x='6' y='12' width='8' height='8' rx='2' fill='%237fd6b4'/%3E%3Crect x='17' y='12' width='8' height='8' rx='2' fill='%23ff9079'/%3E%3C/svg%3E">
 <style>:root{--ink:#f3f6ef;--body:#bfd0cd;--mute:#9ab2b0;--amber:#f2b45c;--live:#7fd6b4;--coral:#ff9079;--blue:#a9c7ff;--plan:#5fa3ab;--line:#2f5e66;--face:#12343d;--well:rgb(12 35 41/.5);color-scheme:dark}
 *{box-sizing:border-box}html{background:#0c2329}
@@ -31,9 +38,30 @@ section.real{margin-top:52px}.task{display:grid;grid-template-columns:140px 1fr;
 .note{margin-top:16px;display:flex;gap:16px;align-items:center;min-height:96px}.note svg{width:56px;height:56px;border-radius:50%;flex:none}.note p:last-child{color:var(--ink);font-size:17px}.move{display:flex;gap:8px;margin-left:auto}.move button{padding:0 14px}
 @media(max-width:860px){.play{grid-template-columns:minmax(0,1fr)}.crew{grid-template-columns:repeat(3,1fr)}.side{display:contents}.answer{position:sticky;top:8px;z-index:1;order:-1;background:#10292f;box-shadow:0 12px 24px rgb(5 18 22/.6)}}
 @media(max-width:720px){.grid{grid-template-columns:auto repeat(12,minmax(0,1fr));gap:4px;font-size:13px}.grid i{width:auto;height:16px}.grid span{padding-right:4px}.task{grid-template-columns:1fr}.steps button{width:36px;min-height:36px}.note{flex-wrap:wrap}.note>div:nth-child(2){flex:1 1 60%}.move{margin:0;width:100%}.move button{flex:1}.crew svg{width:48px;height:48px}.crew small{display:none}}
+/* first screen */
+main{padding-top:0}
+.bar1{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;border-bottom:1px solid var(--line)}
+.name{display:flex;align-items:center;gap:10px;color:var(--ink);font-size:18px;font-weight:650;letter-spacing:-.01em;white-space:nowrap}.name svg{width:26px;height:26px;border-radius:6px;box-shadow:0 0 0 1px var(--line)}
+.bar1 div{display:flex;align-items:center;gap:20px;font-size:14.5px;color:var(--mute);white-space:nowrap}.bar1 a{padding:11px 0}.bar1 a span{white-space:pre}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 336px;gap:20px 56px;align-items:center;padding:26px 0 24px}
+.eyebrow{color:var(--amber);font-size:15px;font-weight:600;margin-bottom:8px}
+h1{font-size:36px;line-height:1.12}.lead{margin-top:12px;font-size:17px;max-width:58ch}
+.task1{display:flex;flex-wrap:wrap;gap:2px 14px;align-items:baseline;margin:0 0 14px;padding-top:16px;border-top:1px solid var(--line)}.task1 h2{font-size:20px;color:var(--amber);letter-spacing:-.01em}.task1 p{font-size:15px;color:var(--body)}
+.ev{display:grid;gap:14px}.ev .sq{display:grid;grid-template-columns:repeat(17,1fr);gap:5px}.ev .sq i{aspect-ratio:1;border-radius:3px;background:var(--live)}.ev p{color:var(--body);font-size:15.5px;display:flex;gap:14px;align-items:center;line-height:1.4}.ev b{color:var(--ink);font-size:42px;font-weight:650;letter-spacing:-.035em;line-height:1}
+.ev p span{text-wrap:balance}@media(min-width:721px){h1 span{display:inline-block}}
+.crew{margin:0 0 16px}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){main{padding-top:0}.bar1{min-height:52px;gap:10px}.bar1 div{gap:12px;font-size:14px}.hero{gap:16px;padding:18px 0 16px}.eyebrow{font-size:14.5px;margin-bottom:6px}h1{font-size:27px}.lead{font-size:16px;margin-top:8px;line-height:1.45}.task1{padding-top:12px;margin-bottom:12px}.task1 h2{font-size:18px;line-height:1.3}}
+@media(max-width:480px){.bar1 a span{display:none}}
+@media(max-width:860px){.ev{gap:10px;max-width:420px}.ev b{font-size:32px}.ev p{font-size:15px}}
+@media(max-width:720px){.crew button{padding:10px 4px 8px}}
 </style></head><body><main>
-<h1>Try to cheat</h1>
-<p class="lead">You are one of the team's AI agents. Pick who you are, then try something. A guard checks every action before it happens, and these are its real answers.</p>
+<header class="bar1"><span class="name"><svg aria-hidden="true" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#163a42"/><rect x="6" y="12" width="8" height="8" rx="2" fill="#7fd6b4"/><rect x="17" y="12" width="8" height="8" rx="2" fill="#ff9079"/></svg>AI Team</span><div><span class="pp">Personal project</span><a href="https://github.com/yashk3105/ai-team"><span>Details on </span>GitHub</a></div></header>
+<div class="hero"><div><p class="eyebrow">For teams that must answer for what AI builds</p>
+<h1>AI agents build the software. <span>None of them can approve its own work.</span></h1>
+<p class="lead">One agent plans, others build, review and test. Every step is on record, and the work waits for a person to decide.</p></div>
+<div class="ev"><div class="sq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p><b>34</b><span>tasks across four projects, each approved by a person</span></p></div></div>
+<div class="task1"><h2>Play one of the agents and try to cheat.</h2><p>A guard checks every action first. These are its real answers.</p></div>
 <div class="crew" role="group" aria-label="Who you are" id="crew"></div>
 <div class="play"><div class="card"><ul class="tries" id="tries"></ul></div>
 <div class="side"><div class="card answer" aria-live="polite"><div class="cmd mono" id="cmd"></div><div id="said"></div></div>
@@ -43,7 +71,7 @@ section.real{margin-top:52px}.task{display:grid;grid-template-columns:140px 1fr;
 <div class="card" style="margin-top:18px"><div id="tasks"></div><p class="keys"><span><i style="background:var(--plan)"></i>Plan</span><span><i style="background:var(--amber)"></i>Build</span><span><i style="background:var(--blue)"></i>Review</span><span><i style="background:var(--live)"></i>Test</span><span><i style="background:var(--coral)"></i>Sent back</span><span><i style="border:1.5px dashed var(--mute)"></i>Interrupted</span></p></div>
 <div class="card note" id="note" aria-live="polite"></div></section>
 
-<footer><p><a href="https://github.com/yashk3105/ai-team">About AI Team</a>, and <a href="https://github.com/yashk3105/rate-limiter">the rate limiter it built</a>.</p>
+<footer><p><a href="https://github.com/yashk3105/ai-team">About AI Team</a>, and <a href="https://yashk3105.github.io/rate-limiter/">the rate limiter it built</a>.</p>
 <p>The answers were collected by asking the team's guard all 72 questions. The one that comes later is from the check that runs when work is saved. Folder names are shortened. Nothing runs here, and nothing you do is sent anywhere.</p>
 <p>This is a personal project. It isn't connected to, sponsored by or endorsed by any employer, past or present.</p></footer>
 </main>
