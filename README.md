@@ -123,11 +123,11 @@ In the first project, the two steps sent back were sets of first tests that were
 </details>
 
 <details>
-<summary><strong>Built with</strong>: Claude Code, Node.js, React and a macOS sandbox</summary>
+<summary><strong>Built with</strong>: AI coding agents, Node.js, React and a macOS sandbox</summary>
 
 | | |
 |---|---|
-| **Agents** | Claude Code, with a model chosen for each stage |
+| **Agents** | AI coding agents, with a model chosen for each stage |
 | **Rules and records** | Node.js, plain files and git |
 | **Isolation** | macOS sandbox, one git working copy for each task, a separate headless Chrome for looking at pages |
 | **Console** | React 19, esbuild, a small Node.js server |
